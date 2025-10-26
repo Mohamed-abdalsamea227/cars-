@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مركز المعلومات عن السيارات</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <button id="languageBtn" class="language-btn">English</button>
+        <h1 id="mainTitle">🚗 مركز المعلومات عن السيارات 🚗</h1>
+        <p id="mainDescription">اكتشف مجموعة واسعة من السيارات العالمية</p>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 ابحث عن سيارة..." autocomplete="off">
+                <button id="clearSearch" class="clear-btn" style="display: none;">✕</button>
+            </div>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all" data-label="all">الكل</button>
+                <button class="filter-btn" data-category="sedan" data-label="sedan">سيدان</button>
+                <button class="filter-btn" data-category="suv" data-label="suv">SUV</button>
+                <button class="filter-btn" data-category="sports" data-label="sports">رياضية</button>
+                <button class="filter-btn" data-category="luxury" data-label="luxury">فاخرة</button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="carsContainer"></main>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <div id="modalImage"></div>
+            <div class="modal-info">
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+                <div class="modal-specs" id="modalSpecs"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p id="footerText">© 2024 مركز المعلومات عن السيارات - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <!-- زر العودة للأعلى -->
+    <button id="scrollToTop" class="scroll-to-top" title="العودة للأعلى">↑</button>
+
+    <script src="languages.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
